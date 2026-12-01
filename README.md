@@ -23,6 +23,8 @@ With a career that spans different industries and technical domains, **I bring v
 
 ## Statistics
 
-![Top Languages](https://ghstats.dev/api/langs?username=nico-figueroa&layout=grid)
+[![My contributions](images/contribs.svg)](https://github.com/cicirello/user-statistician)
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=nico-figueroa)
+[![My languages](images/languages.svg)](https://github.com/cicirello/user-statistician)
+
+[![My repositories](images/repos.svg)](https://github.com/cicirello/user-statistician)
